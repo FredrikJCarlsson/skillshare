@@ -1,0 +1,10 @@
+/config.yaml
+.DS_Store
+.staging/
+/backups/
+/logs/
+/trash/
+/ui/
+/usage/
+/version-check.json
+/skill-version-check.json
