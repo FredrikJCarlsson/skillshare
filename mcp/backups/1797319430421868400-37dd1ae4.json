@@ -1,0 +1,16 @@
+{
+  "id": "1797319430421868400-37dd1ae4",
+  "owner": "C:\\Users\\fredrik.j.carlsson\\AppData\\Roaming\\skillshare\\config.yaml",
+  "target": "codex",
+  "path": "C:\\Users\\fredrik.j.carlsson\\.codex\\config.toml",
+  "before": {
+    "upconnect": null
+  },
+  "after": {
+    "upconnect": {
+      "bearer_token_env_var": "MCP_UPCONNECT_TOKEN",
+      "url": "http://127.0.0.1:47821/mcp"
+    }
+  },
+  "ownership": {}
+}
